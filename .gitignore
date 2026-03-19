@@ -1,0 +1,61 @@
+# Byte-compiled / 最佳化 / DLL
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虛擬環境
+.venv/
+venv/
+env/
+ENV/
+
+# setuptools / 打包產物
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# 測試與覆蓋率
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# 型別檢查 / Linter 快取
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 環境變數與本機設定（勿把金鑰推上 Git）
+.env
+.env.*
+!.env.example
+
+# 編輯器與 OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 常見 TTS / 模型本機檔（若目錄內要放權重可取消註解或調整）
+# *.pt
+# *.pth
+# *.ckpt
+# *.onnx
+# checkpoints/
+# models/
